@@ -80,10 +80,10 @@ WSGI_APPLICATION = 'photography.wsgi.application'
 DATABASES = {
     'default': {
         "ENGINE": "django.db.backends.mysql",
-        "NAME": "bacurimqsxw5xk69r6ya",
-        "USER": "uh1igbo88pcgy9zu",
-        "PASSWORD": "uh1igbo88pcgy9zu",
-        "HOST": "bacurimqsxw5xk69r6ya-mysql.services.clever-cloud.com",
+        "NAME": "bndfmoeqodereozilnzt",
+        "USER": "u0zxky6xdpzrabnr",
+        "PASSWORD": "Vb7U0OXHWBw0k6oraT8y",
+        "HOST": "bndfmoeqodereozilnzt-mysql.services.clever-cloud.com",
         "PORT": "3306",
     }   
 }
